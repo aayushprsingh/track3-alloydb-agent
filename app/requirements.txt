@@ -1,0 +1,18 @@
+# LogiQuery — Python Dependencies
+# ================================
+# Install with: pip install -r requirements.txt
+
+# Web framework
+flask>=3.1.0
+
+# ADK and AI
+google-adk==1.14.0
+
+# Database
+psycopg2-binary>=2.9.10
+
+# Configuration
+python-dotenv>=1.0.1
+
+# Google Cloud
+google-cloud-logging>=4.2.1
